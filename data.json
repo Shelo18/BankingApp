@@ -1,0 +1,99 @@
+{
+  "FirstName": "Nikolozi",
+  "LastName": "Shelia",
+  "CardDetails": {
+    "CardNumber": "1234-5678-9012-3456",
+    "ExpirationDate": "12/28",
+    "CVC": "123"
+  },
+  "PinCode": "4321",
+  "BalanceGEL": 1367.50,
+  "BalanceUSD": 88.89,
+  "BalanceEUR": 24.58,
+  "TransactionHistory": [
+    {
+      "TransactionDate": "2026-06-24T16:28:41.3416797+04:00",
+      "TransactionType": "BalanceInquiry",
+      "AmountGEL": 0,
+      "AmountUSD": 0,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T16:28:51.1189818+04:00",
+      "TransactionType": "GetAmount",
+      "AmountGEL": -20,
+      "AmountUSD": 0,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T16:29:18.875502+04:00",
+      "TransactionType": "ChangePin",
+      "AmountGEL": 0,
+      "AmountUSD": 0,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T16:30:04.6384707+04:00",
+      "TransactionType": "CurrencyConversion",
+      "AmountGEL": -50,
+      "AmountUSD": 18.52,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T16:30:19.5710517+04:00",
+      "TransactionType": "FillAmount",
+      "AmountGEL": 100,
+      "AmountUSD": 0,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T16:30:23.3869515+04:00",
+      "TransactionType": "BalanceInquiry",
+      "AmountGEL": 0,
+      "AmountUSD": 0,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T16:30:34.674279+04:00",
+      "TransactionType": "FillAmount",
+      "AmountGEL": 1500,
+      "AmountUSD": 0,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T16:30:49.4374188+04:00",
+      "TransactionType": "CurrencyConversion",
+      "AmountGEL": -1000,
+      "AmountUSD": 370.37,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T16:31:04.9156319+04:00",
+      "TransactionType": "CurrencyConversion",
+      "AmountGEL": 0,
+      "AmountUSD": -300,
+      "AmountEUR": 274.58
+    },
+    {
+      "TransactionDate": "2026-06-24T16:31:18.912752+04:00",
+      "TransactionType": "CurrencyConversion",
+      "AmountGEL": 0,
+      "AmountUSD": 0,
+      "AmountEUR": -250
+    },
+    {
+      "TransactionDate": "2026-06-24T16:31:21.8919141+04:00",
+      "TransactionType": "BalanceInquiry",
+      "AmountGEL": 0,
+      "AmountUSD": 0,
+      "AmountEUR": 0
+    },
+    {
+      "TransactionDate": "2026-06-24T16:46:33.1184497+04:00",
+      "TransactionType": "BalanceInquiry",
+      "AmountGEL": 0,
+      "AmountUSD": 0,
+      "AmountEUR": 0
+    }
+  ]
+}
