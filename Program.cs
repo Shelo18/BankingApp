@@ -7,7 +7,6 @@ namespace BankingApp
     {
         public static void Main()
         {
-            Console.OutputEncoding = System.Text.Encoding.UTF8;
             var logger = FileLogger.Instance;
             logger.LogInfo("Application Executed");
 
